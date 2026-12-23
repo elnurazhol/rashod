@@ -1,1 +1,1 @@
-{"permission":{"bash":{"*":"ask","rm *":"deny","del *":"deny","Remove-Item *":"deny"}}}
+{"permissions":[{"action":"shell","resource":"*","effect":"ask"},{"action":"shell","resource":"rm *","effect":"deny"},{"action":"shell","resource":"del *","effect":"deny"},{"action":"shell","resource":"Remove-Item *","effect":"deny"}]}
